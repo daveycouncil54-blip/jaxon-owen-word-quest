@@ -1,10 +1,9 @@
 // Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
 
 // Your web app's Firebase configuration
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyCevVi9DTTk2APOJi1RxsOEK4CR_SmxN9c",
   authDomain: "jaxon-owen-word-quest.firebaseapp.com",
   projectId: "jaxon-owen-word-quest",
@@ -14,4 +13,3 @@ const firebaseConfig = {
 };
 
 // Initialize Firebase
-const app = initializeApp(firebaseConfig);
